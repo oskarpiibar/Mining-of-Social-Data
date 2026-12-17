@@ -1,0 +1,25 @@
+method,cluster,size,shown,theme,fit
+objects,0,83,10,protest, 9
+objects,1,607,10,rally, 7
+objects,2,418,10,Informational graphics,7
+objects,3,158,10,protest, 10
+objects,4,117,10,people in protest, 5
+objects,5,200,10,Text announcements and articles,6
+objects,6,244,10,people in protest, 8
+objects,7,79,10,multiple strike, 7
+clip,0,123,10,Informational graphics, 10
+clip,1,490,10,Text announcements and articles, 10
+clip,2,204,10,people, 6
+clip,3,113,10,Event and artist promotions, 8
+clip,4,155,10,Climate strike, 10
+clip,5,131,10,social media, 7
+clip,6,335,10,protest, 10
+clip,7,355,10,protest, 10
+captions,0,329,10,text graphics,10
+captions,1,259,10,strike,8
+captions,2,285,10,protest,10
+captions,3,137,10,campaign,6
+captions,4,322,10,swedish text graphics,8
+captions,5,320,10,protest,10
+captions,6,228,10,social media,7
+captions,7,26,10,numbers,10
